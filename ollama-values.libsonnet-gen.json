@@ -1,0 +1,10 @@
+{
+  "description": "ollama Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "ollama",
+    "repo": "https://otwld.github.io/ollama-helm",
+    "versionLimit": 4
+  }
+}
